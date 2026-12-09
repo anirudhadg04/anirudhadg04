@@ -1,0 +1,42 @@
+<div align="center">
+
+### Anirudha Gururaja
+
+*into breaking things, testing edge cases, and learning web pentesting.*
+
+[LinkedIn](https://linkedin.com/in/anirudhadg) · [Hashnode](https://anirudhadg.hashnode.dev) · [Email](mailto:anirudhaworks365@gmail.com)
+
+</div>
+
+---
+
+- **what i actually enjoy** — testing features, poking at edge cases, and seeing how apps behave when you push them
+- **currently learning** — web app pentesting & vulnerability hunting (mostly through [PortSwigger Labs](https://anirudhadg.hashnode.dev/series/websecurity) + OWASP Juice Shop)
+- **how i ship** — AI-assisted coding to turn ideas into working prototypes, then testing the hell out of them
+- **based in** — Bangalore, India
+
+---
+
+### Things I've Built & Tested
+
+- **SecureBox** — Encrypted document vault (`AES-256-GCM`, `ECDH P-256`, Shamir's Secret Sharing)
+- **Lattice-Gate** — Post-quantum E2E messaging & file sharing in pure Node.js (`ML-KEM-768`, `ML-DSA-65`)
+- **Loka-AI** — Multilingual voice-first Android prototype across 11 Indian languages
+- **tabzero** — Local-first digital wellness extension + Android app
+- **SeeThrough** — Smart glasses face detection & recognition experiments in Python
+
+---
+
+### Toolkit
+
+<div align="center">
+
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-111111?style=flat-square&logo=burpsuite&logoColor=white)
+![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-111111?style=flat-square&logo=linux&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-111111?style=flat-square&logo=selenium&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-111111?style=flat-square&logo=pytest&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=white)
+
+</div>
