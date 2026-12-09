@@ -22,6 +22,8 @@
 - **Lattice-Gate** — Post-quantum E2E messaging & file sharing in pure Node.js (`ML-KEM-768`, `ML-DSA-65`)
 - **SecureBox** — Encrypted document vault (`AES-256-GCM`, `ECDH P-256`, Shamir's Secret Sharing)
 - **tabzero** — Local-first digital wellness extension + Android app
+- **Loka-AI** — Multilingual voice-first Android prototype across 11 Indian languages *(paused — revisiting for deeper multi-step action training)*
+- **SeeThrough** — Smart glasses face detection prototype in Python *(upcoming — waiting on hardware)*
 
 ---
 
