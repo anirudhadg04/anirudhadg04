@@ -1,6 +1,6 @@
 <div align="center">
 
-### Anirudha DG
+### Anirudha Gururaja
 
 *into breaking things, testing edge cases, and learning web pentesting.*
 
@@ -17,13 +17,11 @@
 
 ---
 
-### Things I've Built & Tested
+### Highlights
 
-- **SecureBox** — Encrypted document vault (`AES-256-GCM`, `ECDH P-256`, Shamir's Secret Sharing)
 - **Lattice-Gate** — Post-quantum E2E messaging & file sharing in pure Node.js (`ML-KEM-768`, `ML-DSA-65`)
-- **Loka-AI** — Multilingual voice-first Android prototype across 11 Indian languages
+- **SecureBox** — Encrypted document vault (`AES-256-GCM`, `ECDH P-256`, Shamir's Secret Sharing)
 - **tabzero** — Local-first digital wellness extension + Android app
-- **SeeThrough** — Smart glasses face detection & recognition experiments in Python
 
 ---
 
