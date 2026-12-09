@@ -27,6 +27,15 @@
 
 ---
 
+### Wins & Current Work
+
+- **1st Place** — *Chaos to Solution* Hackathon (ANVAYA 2026, SJCIT & IEEE Bangalore Section)
+- **Round 2** — Scaler × Wispr Flow Hackathon (*Loka-AI*)
+- **Cybersecurity @ Dg Interns Hub** — Snort 3 IDS & host SIEM rules, SOC alert correlation, and Linux/web VAPT
+- **Offensive Security @ InLighnX Global** — Python multithreaded TCP port scanner & passive DNS enumeration
+
+---
+
 ### Toolkit
 
 <div align="center">
