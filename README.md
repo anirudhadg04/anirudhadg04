@@ -1,6 +1,6 @@
 <div align="center">
 
-### Anirudha Gururaja
+### Anirudha DG
 
 *into breaking things, testing edge cases, and learning web pentesting.*
 
