@@ -27,7 +27,7 @@
 
 ---
 
-### Wins & Current Work
+### Achievements & Experience
 
 - **1st Place** — *Chaos to Solution* Hackathon (ANVAYA 2026, SJCIT & IEEE Bangalore Section)
 - **Round 2** — Scaler × Wispr Flow Hackathon (*Loka-AI*)
