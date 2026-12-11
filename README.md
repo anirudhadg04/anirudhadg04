@@ -39,17 +39,9 @@
 ### Daily Work
 
 <!-- NEETCODE:START -->
-*Latest NeetCode submissions (34 solved)*
-
-| Date | Problem | Topic |
-| :--- | :--- | :--- |
-| 2026-12-11 | Submission 1 | Concatenation Of Array |
-| 2026-12-11 | Submission 3 | Top K Elements In List |
-| 2026-12-11 | Submission 2 | Top K Elements In List |
-| 2026-12-11 | Submission 0 | Duplicate Integer |
-| 2026-12-11 | Submission 1 | Duplicate Integer |
-| 2026-12-11 | Submission 0 | Score Of A String |
-| 2026-12-11 | Submission 0 | Is Subsequence |
+<p align="center">
+  <img src="./assets/neetcode-heatmap.svg" alt="NeetCode Activity" />
+</p>
 <!-- NEETCODE:END -->
 
 ---
