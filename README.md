@@ -39,9 +39,9 @@
 ### Problem Solving
 
 <!-- NEETCODE:START -->
-<p align="center">
-  <img src="./assets/neetcode-stats.svg" alt="NeetCode Stats" />
-</p>
+| Problems Solved | Max Streak |
+| :---: | :---: |
+| 13 | 1 day |
 <!-- NEETCODE:END -->
 
 ---
