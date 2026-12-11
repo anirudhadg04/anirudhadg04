@@ -40,7 +40,7 @@
 
 <!-- NEETCODE:START -->
 <p align="center">
-  <img src="./assets/neetcode-heatmap.svg" alt="NeetCode Activity" />
+  <img src="./assets/neetcode-stats.svg" alt="NeetCode Stats" />
 </p>
 <!-- NEETCODE:END -->
 
