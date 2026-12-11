@@ -36,6 +36,14 @@
 
 ---
 
+### Daily Work
+
+<!-- NEETCODE:START -->
+*Syncing NeetCode progress...*
+<!-- NEETCODE:END -->
+
+---
+
 ### Toolkit
 
 <div align="center">
