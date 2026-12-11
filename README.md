@@ -36,7 +36,7 @@
 
 ---
 
-### Daily Work
+### Problem Solving
 
 <!-- NEETCODE:START -->
 <p align="center">
